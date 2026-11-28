@@ -1,5 +1,30 @@
 [
   {
+    "primary_threat": "Forecasted Severe Landslide Window",
+    "location": "Kigali, Rwanda",
+    "severity": "Severe",
+    "lat": -1.9706,
+    "lon": 30.1044,
+    "cascading_effects": [
+      "road network blockage",
+      "disruption of water supply"
+    ],
+    "is_demo": false,
+    "probability": "27.0%",
+    "calculation_breakdown": {
+      "sample_size": 90,
+      "regional_readings_400km": 2,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 35.9,
+      "intensity_component": 31.5,
+      "momentum_component": 0.0
+    },
+    "time_of_event": "2026-11-30T11:56:09Z"
+  },
+  {
     "primary_threat": "Forecasted Severe Cyclone Window",
     "location": "Coastal Region, Bangladesh",
     "severity": "Severe",
