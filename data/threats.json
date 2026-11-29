@@ -1,5 +1,30 @@
 [
   {
+    "primary_threat": "Forecasted Severe Tropical Cyclone Window",
+    "location": "Miami-Dade County, Florida, USA",
+    "severity": "Severe",
+    "lat": 25.7617,
+    "lon": -80.1918,
+    "cascading_effects": [
+      "storm surge flooding",
+      "high wind damage"
+    ],
+    "is_demo": false,
+    "probability": "43.9%",
+    "calculation_breakdown": {
+      "sample_size": 90,
+      "regional_readings_400km": 20,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 78.3,
+      "intensity_component": 31.5,
+      "momentum_component": 0.0
+    },
+    "time_of_event": "2026-12-01T00:04:59Z"
+  },
+  {
     "primary_threat": "Forecasted Severe Tornado Window",
     "location": "Mississippi River Valley, USA",
     "severity": "Severe",
