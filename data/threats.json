@@ -1,5 +1,30 @@
 [
   {
+    "primary_threat": "Forecasted Severe Earthquake Window",
+    "location": "San Andreas Fault Region, California, USA",
+    "severity": "Severe",
+    "lat": 36.7783,
+    "lon": -119.4179,
+    "cascading_effects": [
+      "aftershock sequence",
+      "potential landslides in foothill zones"
+    ],
+    "is_demo": false,
+    "probability": "44.7%",
+    "calculation_breakdown": {
+      "sample_size": 90,
+      "regional_readings_400km": 22,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 80.2,
+      "intensity_component": 31.5,
+      "momentum_component": 0.0
+    },
+    "time_of_event": "2026-12-01T00:41:51Z"
+  },
+  {
     "primary_threat": "Forecasted Severe Storm Surge Window",
     "location": "Bengaluru, India",
     "severity": "Severe",
