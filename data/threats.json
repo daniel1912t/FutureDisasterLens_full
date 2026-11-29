@@ -1,5 +1,30 @@
 [
   {
+    "primary_threat": "Forecasted Volcanic Eruption Window",
+    "location": "Puerto Rico, United States",
+    "severity": "Severe",
+    "lat": 18.2208,
+    "lon": -66.5901,
+    "cascading_effects": [
+      "ash fall affecting air traffic",
+      "lahar flows in mountainous terrain"
+    ],
+    "is_demo": false,
+    "probability": "27.0%",
+    "calculation_breakdown": {
+      "sample_size": 90,
+      "regional_readings_400km": 2,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 35.9,
+      "intensity_component": 31.5,
+      "momentum_component": 0.0
+    },
+    "time_of_event": "2026-12-01T04:01:49Z"
+  },
+  {
     "primary_threat": "Forecasted Severe Tsunami Window",
     "location": "Valpara\u00edso Region, Chile",
     "severity": "Severe",
