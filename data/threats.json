@@ -1,5 +1,31 @@
 [
   {
+    "primary_threat": "Forecasted Volcanic Eruption Window",
+    "location": "Mount Etna, Sicily, Italy",
+    "severity": "Severe",
+    "lat": 37.751,
+    "lon": 14.993,
+    "cascading_effects": [
+      "ashfall affecting air traffic",
+      "lava flows causing local evacuations",
+      "lahar generation impacting downstream communities"
+    ],
+    "is_demo": false,
+    "probability": "23.8%",
+    "calculation_breakdown": {
+      "sample_size": 98,
+      "regional_readings_400km": 0,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 12.0,
+      "intensity_component": 31.5,
+      "momentum_component": 32.0
+    },
+    "time_of_event": "2026-11-30T04:54:41Z"
+  },
+  {
     "primary_threat": "Forecasted Severe Flood Window",
     "location": "Mekong Delta, Vietnam",
     "severity": "Severe",
@@ -2964,31 +2990,6 @@
       "momentum_component": 0.0
     },
     "time_of_event": "2026-11-29T18:54:34Z"
-  },
-  {
-    "primary_threat": "Forecasted Volcanic Eruption Window",
-    "location": "Sicily, Italy",
-    "severity": "Severe",
-    "lat": 37.748,
-    "lon": 15.004,
-    "cascading_effects": [
-      "ash fall affecting air traffic",
-      "lava flows threatening nearby settlements"
-    ],
-    "is_demo": false,
-    "probability": "23.8%",
-    "calculation_breakdown": {
-      "sample_size": 90,
-      "regional_readings_400km": 0,
-      "recent_24h_readings": 0,
-      "oef_b_value": 1.0,
-      "max_barometric_drop_hpa": 0.0,
-      "max_gnss_drift_mm": 0.0,
-      "density_component": 12.0,
-      "intensity_component": 31.5,
-      "momentum_component": 32.0
-    },
-    "time_of_event": "2026-11-30T04:49:01Z"
   },
   {
     "primary_threat": "Forecasted Severe Tsunami Window",
