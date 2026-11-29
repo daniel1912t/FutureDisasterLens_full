@@ -1,5 +1,30 @@
 [
   {
+    "primary_threat": "Forecasted Severe Landslide Window",
+    "location": "Solukhumbu District, Nepal",
+    "severity": "Severe",
+    "lat": 27.9878,
+    "lon": 86.925,
+    "cascading_effects": [
+      "river damming and flash flooding",
+      "disruption of transportation routes and loss of infrastructure"
+    ],
+    "is_demo": false,
+    "probability": "23.8%",
+    "calculation_breakdown": {
+      "sample_size": 98,
+      "regional_readings_400km": 0,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 12.0,
+      "intensity_component": 31.5,
+      "momentum_component": 32.0
+    },
+    "time_of_event": "2026-11-30T06:31:39Z"
+  },
+  {
     "primary_threat": "Forecasted Severe Earthquake Window",
     "location": "Mendoza Province, Argentina",
     "severity": "Severe",
@@ -2435,31 +2460,6 @@
       "momentum_component": 32.0
     },
     "time_of_event": "2026-11-29T18:41:20Z"
-  },
-  {
-    "primary_threat": "Forecasted Severe Earthquake Window",
-    "location": "Kathmandu, Nepal",
-    "severity": "Severe",
-    "lat": 27.7172,
-    "lon": 85.324,
-    "cascading_effects": [
-      "building collapse",
-      "landslide triggering"
-    ],
-    "is_demo": false,
-    "probability": "23.8%",
-    "calculation_breakdown": {
-      "sample_size": 90,
-      "regional_readings_400km": 0,
-      "recent_24h_readings": 0,
-      "oef_b_value": 1.0,
-      "max_barometric_drop_hpa": 0.0,
-      "max_gnss_drift_mm": 0.0,
-      "density_component": 12.0,
-      "intensity_component": 31.5,
-      "momentum_component": 32.0
-    },
-    "time_of_event": "2026-11-30T06:33:44Z"
   },
   {
     "primary_threat": "Forecasted Volcanic Eruption Window",
