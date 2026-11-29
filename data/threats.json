@@ -1,6 +1,32 @@
 [
   {
     "primary_threat": "Forecasted Severe Earthquake Window",
+    "location": "Los Angeles, United States",
+    "severity": "Severe",
+    "lat": 34.0522,
+    "lon": -118.2437,
+    "cascading_effects": [
+      "infrastructure collapse",
+      "aftershock sequence",
+      "secondary landslides"
+    ],
+    "is_demo": false,
+    "probability": "41.0%",
+    "calculation_breakdown": {
+      "sample_size": 90,
+      "regional_readings_400km": 14,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 70.9,
+      "intensity_component": 31.5,
+      "momentum_component": 0.0
+    },
+    "time_of_event": "2026-12-01T06:02:21Z"
+  },
+  {
+    "primary_threat": "Forecasted Severe Earthquake Window",
     "location": "Istanbul, Turkey",
     "severity": "Severe",
     "lat": 41.0082,
