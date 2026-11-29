@@ -1,5 +1,30 @@
 [
   {
+    "primary_threat": "Forecasted Severe Earthquake Window",
+    "location": "San Francisco Bay Area, USA",
+    "severity": "Severe",
+    "lat": 37.7749,
+    "lon": -122.4194,
+    "cascading_effects": [
+      "Infrastructure collapse",
+      "Tsunami generation in coastal bays"
+    ],
+    "is_demo": false,
+    "probability": "34.3%",
+    "calculation_breakdown": {
+      "sample_size": 98,
+      "regional_readings_400km": 6,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 54.4,
+      "intensity_component": 31.5,
+      "momentum_component": 0.0
+    },
+    "time_of_event": "2026-11-30T10:06:52Z"
+  },
+  {
     "primary_threat": "Forecasted Severe Landslide Window",
     "location": "Lusaka Province, Zambia",
     "severity": "Severe",
