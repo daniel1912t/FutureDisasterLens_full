@@ -1,5 +1,31 @@
 [
   {
+    "primary_threat": "Forecasted Severe Storm Surge Window",
+    "location": "Manila, Philippines",
+    "severity": "Severe",
+    "lat": 14.6,
+    "lon": 121.0,
+    "cascading_effects": [
+      "coastal flooding",
+      "infrastructure damage",
+      "disruption of power and communications"
+    ],
+    "is_demo": false,
+    "probability": "23.8%",
+    "calculation_breakdown": {
+      "sample_size": 90,
+      "regional_readings_400km": 0,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 12.0,
+      "intensity_component": 31.5,
+      "momentum_component": 32.0
+    },
+    "time_of_event": "2026-11-30T16:02:48Z"
+  },
+  {
     "primary_threat": "Forecasted Volcanic Eruption Window",
     "location": "Misti Volcano, Arequipa, Peru",
     "severity": "Severe",
@@ -957,31 +983,6 @@
       "momentum_component": 32.0
     },
     "time_of_event": "2026-12-01T00:24:50Z"
-  },
-  {
-    "primary_threat": "Forecasted Severe Storm Window",
-    "location": "Manila, Philippines",
-    "severity": "Severe",
-    "lat": 14.5995,
-    "lon": 120.9842,
-    "cascading_effects": [
-      "flash flooding",
-      "urban landslides"
-    ],
-    "is_demo": false,
-    "probability": "23.8%",
-    "calculation_breakdown": {
-      "sample_size": 90,
-      "regional_readings_400km": 0,
-      "recent_24h_readings": 0,
-      "oef_b_value": 1.0,
-      "max_barometric_drop_hpa": 0.0,
-      "max_gnss_drift_mm": 0.0,
-      "density_component": 12.0,
-      "intensity_component": 31.5,
-      "momentum_component": 32.0
-    },
-    "time_of_event": "2026-11-30T16:19:36Z"
   },
   {
     "primary_threat": "Forecasted Severe Storm Window",
