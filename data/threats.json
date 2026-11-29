@@ -1,5 +1,30 @@
 [
   {
+    "primary_threat": "Forecasted Severe Landslide Window",
+    "location": "Andes Mountains, Chile",
+    "severity": "Severe",
+    "lat": -32.65,
+    "lon": -70.01,
+    "cascading_effects": [
+      "river damming",
+      "downstream flooding"
+    ],
+    "is_demo": false,
+    "probability": "23.8%",
+    "calculation_breakdown": {
+      "sample_size": 98,
+      "regional_readings_400km": 0,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 12.0,
+      "intensity_component": 31.5,
+      "momentum_component": 32.0
+    },
+    "time_of_event": "2026-11-30T05:27:54Z"
+  },
+  {
     "primary_threat": "Forecasted Severe Tornado Window",
     "location": "Oklahoma City, Oklahoma, USA",
     "severity": "Severe",
@@ -2536,31 +2561,6 @@
       "momentum_component": 32.0
     },
     "time_of_event": "2026-11-29T19:20:13Z"
-  },
-  {
-    "primary_threat": "Forecasted Severe Earthquake Window",
-    "location": "Santiago, Chile",
-    "severity": "Severe",
-    "lat": -33.4489,
-    "lon": -70.6693,
-    "cascading_effects": [
-      "Infrastructure collapse",
-      "Secondary landslides"
-    ],
-    "is_demo": false,
-    "probability": "23.8%",
-    "calculation_breakdown": {
-      "sample_size": 90,
-      "regional_readings_400km": 0,
-      "recent_24h_readings": 0,
-      "oef_b_value": 1.0,
-      "max_barometric_drop_hpa": 0.0,
-      "max_gnss_drift_mm": 0.0,
-      "density_component": 12.0,
-      "intensity_component": 31.5,
-      "momentum_component": 32.0
-    },
-    "time_of_event": "2026-11-30T05:13:38Z"
   },
   {
     "primary_threat": "Forecasted Severe Flood Window",
