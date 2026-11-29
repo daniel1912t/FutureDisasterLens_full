@@ -1,5 +1,30 @@
 [
   {
+    "primary_threat": "Forecasted Severe Earthquake Window",
+    "location": "Central California, USA",
+    "severity": "Severe",
+    "lat": 36.5,
+    "lon": -121.0,
+    "cascading_effects": [
+      "ground rupture",
+      "infrastructure collapse"
+    ],
+    "is_demo": false,
+    "probability": "43.9%",
+    "calculation_breakdown": {
+      "sample_size": 90,
+      "regional_readings_400km": 20,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 78.3,
+      "intensity_component": 31.5,
+      "momentum_component": 0.0
+    },
+    "time_of_event": "2026-11-30T20:58:10Z"
+  },
+  {
     "primary_threat": "Forecasted Severe Flood Window",
     "location": "Mekong Delta, Vietnam",
     "severity": "Severe",
