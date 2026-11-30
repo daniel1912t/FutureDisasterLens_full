@@ -1,5 +1,30 @@
 [
   {
+    "primary_threat": "Forecasted Severe Landslide Window",
+    "location": "Himalayan Foothills, Nepal",
+    "severity": "Severe",
+    "lat": 28.1,
+    "lon": 85.9,
+    "cascading_effects": [
+      "river damming",
+      "downstream flooding"
+    ],
+    "is_demo": false,
+    "probability": "23.8%",
+    "calculation_breakdown": {
+      "sample_size": 98,
+      "regional_readings_400km": 0,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 12.0,
+      "intensity_component": 31.5,
+      "momentum_component": 32.0
+    },
+    "time_of_event": "2026-12-01T22:27:30Z"
+  },
+  {
     "primary_threat": "Forecasted Severe Tsunami Window",
     "location": "Gulf of Alaska, USA",
     "severity": "Severe",
@@ -2541,31 +2566,6 @@
       "momentum_component": 32.0
     },
     "time_of_event": "2026-12-01T22:48:08Z"
-  },
-  {
-    "primary_threat": "Forecasted Severe Landslide Window",
-    "location": "Kathmandu Valley, Nepal",
-    "severity": "Severe",
-    "lat": 27.7172,
-    "lon": 85.324,
-    "cascading_effects": [
-      "road closures",
-      "disruption of water supply"
-    ],
-    "is_demo": false,
-    "probability": "23.8%",
-    "calculation_breakdown": {
-      "sample_size": 90,
-      "regional_readings_400km": 0,
-      "recent_24h_readings": 0,
-      "oef_b_value": 1.0,
-      "max_barometric_drop_hpa": 0.0,
-      "max_gnss_drift_mm": 0.0,
-      "density_component": 12.0,
-      "intensity_component": 31.5,
-      "momentum_component": 32.0
-    },
-    "time_of_event": "2026-12-01T22:42:52Z"
   },
   {
     "primary_threat": "Forecasted Severe Landslide Window",
