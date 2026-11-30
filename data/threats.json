@@ -1,5 +1,31 @@
 [
   {
+    "primary_threat": "Forecasted Flash Flood Window",
+    "location": "Jakarta, Indonesia",
+    "severity": "Severe",
+    "lat": -6.2088,
+    "lon": 106.8456,
+    "cascading_effects": [
+      "urban flooding",
+      "mass transit disruption",
+      "soil liquefaction in low-lying districts"
+    ],
+    "is_demo": false,
+    "probability": "23.4%",
+    "calculation_breakdown": {
+      "sample_size": 98,
+      "regional_readings_400km": 1,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 27.1,
+      "intensity_component": 31.5,
+      "momentum_component": 0.0
+    },
+    "time_of_event": "2026-12-01T02:03:04Z"
+  },
+  {
     "primary_threat": "Forecasted Tsunami Wave Arrival Window",
     "location": "Kochi Prefecture, Japan",
     "severity": "Severe",
