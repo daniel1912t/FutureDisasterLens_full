@@ -1,5 +1,30 @@
 [
   {
+    "primary_threat": "Forecasted Volcanic Eruption Window",
+    "location": "Los Lagos Region, Chile",
+    "severity": "Severe",
+    "lat": -41.5,
+    "lon": -72.0,
+    "cascading_effects": [
+      "ash fallout affecting air traffic",
+      "lahar flows impacting downstream communities"
+    ],
+    "is_demo": false,
+    "probability": "23.8%",
+    "calculation_breakdown": {
+      "sample_size": 98,
+      "regional_readings_400km": 0,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 12.0,
+      "intensity_component": 31.5,
+      "momentum_component": 32.0
+    },
+    "time_of_event": "2026-12-02T09:31:36Z"
+  },
+  {
     "primary_threat": "Forecasted Severe Tornado Outbreak Window",
     "location": "Oklahoma Plains, United States",
     "severity": "Severe",
@@ -25075,19 +25100,5 @@
     ],
     "is_demo": false,
     "time_of_event": "2026-11-27T01:58:54Z"
-  },
-  {
-    "primary_threat": "Forecasted Wildfire Window",
-    "location": "Greene, Tennessee, USA",
-    "severity": "Moderate",
-    "probability": "68%",
-    "lat": 36.36,
-    "lon": -82.8,
-    "cascading_effects": [
-      "air quality degradation",
-      "evacuation of nearby communities"
-    ],
-    "is_demo": false,
-    "time_of_event": "2026-11-27T11:32:40Z"
   }
 ]
