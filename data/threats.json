@@ -1,5 +1,30 @@
 [
   {
+    "primary_threat": "Forecasted Volcanic Eruption Window",
+    "location": "Mount Nyiragongo, Democratic Republic of the Congo",
+    "severity": "Severe",
+    "lat": -1.5167,
+    "lon": 29.25,
+    "cascading_effects": [
+      "lava flow inundation",
+      "ash plume dispersal affecting air traffic"
+    ],
+    "is_demo": false,
+    "probability": "23.8%",
+    "calculation_breakdown": {
+      "sample_size": 98,
+      "regional_readings_400km": 0,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 12.0,
+      "intensity_component": 31.5,
+      "momentum_component": 32.0
+    },
+    "time_of_event": "2026-12-02T10:22:01Z"
+  },
+  {
     "primary_threat": "Forecasted Severe Landslide Window",
     "location": "Andes Foothills, Colombia",
     "severity": "Severe",
@@ -25144,29 +25169,5 @@
       "momentum_component": 0.0
     },
     "time_of_event": "2026-11-27T03:51:54Z"
-  },
-  {
-    "primary_threat": "Forecasted Seismic Window",
-    "location": "Arequipa Region, Peru",
-    "severity": "Extreme",
-    "lat": -14.9934,
-    "lon": -75.8807,
-    "cascading_effects": [
-      "landslide risk",
-      "infrastructure damage",
-      "potential tsunami in coastal areas"
-    ],
-    "is_demo": false,
-    "probability": "56.9%",
-    "calculation_breakdown": {
-      "sample_size": 1000,
-      "regional_anomalies_400km": 8,
-      "recent_24h_anomalies": 0,
-      "peak_sensor_magnitude": 5.9,
-      "density_component": 67.4,
-      "intensity_component": 74.9,
-      "momentum_component": 0.0
-    },
-    "time_of_event": "2026-11-27T03:39:50Z"
   }
 ]
