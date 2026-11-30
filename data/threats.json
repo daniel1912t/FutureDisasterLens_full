@@ -1,5 +1,31 @@
 [
   {
+    "primary_threat": "Forecasted Severe Tsunami Window",
+    "location": "Gulf of Alaska, USA",
+    "severity": "Severe",
+    "lat": 58.5,
+    "lon": -152.3,
+    "cascading_effects": [
+      "Coastal inundation",
+      "Infrastructure damage",
+      "Disruption of maritime traffic"
+    ],
+    "is_demo": false,
+    "probability": "27.0%",
+    "calculation_breakdown": {
+      "sample_size": 98,
+      "regional_readings_400km": 2,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 35.9,
+      "intensity_component": 31.5,
+      "momentum_component": 0.0
+    },
+    "time_of_event": "2026-12-02T08:21:10Z"
+  },
+  {
     "primary_threat": "Forecasted Severe Flood Window",
     "location": "Kanto Plain, Japan",
     "severity": "Severe",
