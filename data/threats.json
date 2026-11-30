@@ -1,5 +1,30 @@
 [
   {
+    "primary_threat": "Forecasted Severe Landslide Window",
+    "location": "Canterbury Region, New Zealand",
+    "severity": "Severe",
+    "lat": -43.5,
+    "lon": 172.6,
+    "cascading_effects": [
+      "road network blockage",
+      "river damming and downstream flooding"
+    ],
+    "is_demo": false,
+    "probability": "23.8%",
+    "calculation_breakdown": {
+      "sample_size": 98,
+      "regional_readings_400km": 0,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 12.0,
+      "intensity_component": 31.5,
+      "momentum_component": 32.0
+    },
+    "time_of_event": "2026-12-02T10:11:29Z"
+  },
+  {
     "primary_threat": "Forecasted Tsunami Wave Arrival Window",
     "location": "Nankai Trough, Japan",
     "severity": "Severe",
@@ -25142,20 +25167,5 @@
       "momentum_component": 0.0
     },
     "time_of_event": "2026-11-27T03:30:52Z"
-  },
-  {
-    "primary_threat": "Forecasted Wildfire Window",
-    "location": "Stevens, Washington, USA",
-    "severity": "Moderate",
-    "probability": "68%",
-    "lat": 48.4,
-    "lon": -117.53,
-    "cascading_effects": [
-      "Air quality degradation",
-      "Potential road closures",
-      "Threat to nearby timber resources"
-    ],
-    "is_demo": false,
-    "time_of_event": "2026-11-27T13:22:27Z"
   }
 ]
