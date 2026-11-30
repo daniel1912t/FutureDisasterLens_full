@@ -1,5 +1,30 @@
 [
   {
+    "primary_threat": "Forecasted Severe Earthquake Window",
+    "location": "Southern California, USA",
+    "severity": "Severe",
+    "lat": 34.05,
+    "lon": -118.25,
+    "cascading_effects": [
+      "Infrastructure collapse",
+      "Secondary landslides"
+    ],
+    "is_demo": false,
+    "probability": "45.8%",
+    "calculation_breakdown": {
+      "sample_size": 90,
+      "regional_readings_400km": 25,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 82.9,
+      "intensity_component": 31.5,
+      "momentum_component": 0.0
+    },
+    "time_of_event": "2026-12-01T11:57:21Z"
+  },
+  {
     "primary_threat": "Forecasted Severe Cyclone Window",
     "location": "Gulf of Oman, Oman",
     "severity": "Severe",
@@ -726,31 +751,6 @@
       "momentum_component": 32.0
     },
     "time_of_event": "2026-12-01T13:24:41Z"
-  },
-  {
-    "primary_threat": "Forecasted Severe Earthquake Window",
-    "location": "Los Angeles, United States",
-    "severity": "Severe",
-    "lat": 34.0522,
-    "lon": -118.2437,
-    "cascading_effects": [
-      "building collapse",
-      "infrastructure disruption"
-    ],
-    "is_demo": false,
-    "probability": "43.9%",
-    "calculation_breakdown": {
-      "sample_size": 90,
-      "regional_readings_400km": 20,
-      "recent_24h_readings": 0,
-      "oef_b_value": 1.0,
-      "max_barometric_drop_hpa": 0.0,
-      "max_gnss_drift_mm": 0.0,
-      "density_component": 78.3,
-      "intensity_component": 31.5,
-      "momentum_component": 0.0
-    },
-    "time_of_event": "2026-12-01T11:17:23Z"
   },
   {
     "primary_threat": "Forecasted Volcanic Eruption Window",
