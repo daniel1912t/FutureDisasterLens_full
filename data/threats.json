@@ -1,5 +1,31 @@
 [
   {
+    "primary_threat": "Forecasted Severe Flood Window",
+    "location": "Nile Delta, Egypt",
+    "severity": "Severe",
+    "lat": 30.9,
+    "lon": 31.2,
+    "cascading_effects": [
+      "riverine inundation",
+      "agricultural crop loss",
+      "displacement of populations"
+    ],
+    "is_demo": false,
+    "probability": "23.8%",
+    "calculation_breakdown": {
+      "sample_size": 98,
+      "regional_readings_400km": 0,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 12.0,
+      "intensity_component": 31.5,
+      "momentum_component": 32.0
+    },
+    "time_of_event": "2026-12-01T21:13:44Z"
+  },
+  {
     "primary_threat": "Forecasted Volcanic Eruption Window",
     "location": "Icelandic Rift Zone, Iceland",
     "severity": "Severe",
@@ -25042,20 +25068,5 @@
     ],
     "is_demo": false,
     "time_of_event": "2026-11-27T01:04:48Z"
-  },
-  {
-    "primary_threat": "Forecasted Seismic Window",
-    "location": "North of Hicks Bay, New Zealand",
-    "severity": "Severe",
-    "probability": "78%",
-    "lat": -35.97,
-    "lon": 178.64,
-    "cascading_effects": [
-      "Potential tsunami generation",
-      "Infrastructure damage to coastal communities",
-      "Disruption of maritime navigation"
-    ],
-    "is_demo": false,
-    "time_of_event": "2026-11-27T10:54:56Z"
   }
 ]
