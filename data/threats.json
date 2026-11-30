@@ -1,5 +1,30 @@
 [
   {
+    "primary_threat": "Forecasted Severe Landslide Window",
+    "location": "Mendoza Province, Argentina",
+    "severity": "Extreme",
+    "lat": -32.9,
+    "lon": -68.8,
+    "cascading_effects": [
+      "river damming and flash flooding",
+      "infrastructure collapse and road blockage"
+    ],
+    "is_demo": false,
+    "probability": "26.7%",
+    "calculation_breakdown": {
+      "sample_size": 98,
+      "regional_readings_400km": 0,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 12.0,
+      "intensity_component": 38.7,
+      "momentum_component": 32.0
+    },
+    "time_of_event": "2026-11-30T16:52:42Z"
+  },
+  {
     "primary_threat": "Forecasted Severe Thunderstorm Outbreak Window",
     "location": "Midwest United States",
     "severity": "Severe",
@@ -6115,31 +6140,6 @@
       "momentum_component": 32.0
     },
     "time_of_event": "2026-11-30T06:31:39Z"
-  },
-  {
-    "primary_threat": "Forecasted Severe Earthquake Window",
-    "location": "Mendoza Province, Argentina",
-    "severity": "Severe",
-    "lat": -32.8895,
-    "lon": -68.8458,
-    "cascading_effects": [
-      "landslide risk in Andean foothills",
-      "disruption of hydroelectric dam operations"
-    ],
-    "is_demo": false,
-    "probability": "23.4%",
-    "calculation_breakdown": {
-      "sample_size": 98,
-      "regional_readings_400km": 1,
-      "recent_24h_readings": 0,
-      "oef_b_value": 1.0,
-      "max_barometric_drop_hpa": 0.0,
-      "max_gnss_drift_mm": 0.0,
-      "density_component": 27.1,
-      "intensity_component": 31.5,
-      "momentum_component": 0.0
-    },
-    "time_of_event": "2026-11-30T16:24:14Z"
   },
   {
     "primary_threat": "Forecasted Volcanic Eruption Window",
