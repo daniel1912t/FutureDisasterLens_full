@@ -1,5 +1,30 @@
 [
   {
+    "primary_threat": "Forecasted Severe Earthquake Window",
+    "location": "Central California, United States",
+    "severity": "Severe",
+    "lat": 36.5,
+    "lon": -119.8,
+    "cascading_effects": [
+      "surface rupture",
+      "landslide risk in foothill regions"
+    ],
+    "is_demo": false,
+    "probability": "41.5%",
+    "calculation_breakdown": {
+      "sample_size": 98,
+      "regional_readings_400km": 15,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 72.3,
+      "intensity_component": 31.5,
+      "momentum_component": 0.0
+    },
+    "time_of_event": "2026-12-01T16:14:59Z"
+  },
+  {
     "primary_threat": "Forecasted Severe Tropical Cyclone Window",
     "location": "Gulf Coast, United States",
     "severity": "Severe",
