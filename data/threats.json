@@ -1,5 +1,30 @@
 [
   {
+    "primary_threat": "Forecasted Major Earthquake Window",
+    "location": "Tokyo, Japan",
+    "severity": "Severe",
+    "lat": 35.6895,
+    "lon": 139.6917,
+    "cascading_effects": [
+      "infrastructure collapse",
+      "tsunami generation"
+    ],
+    "is_demo": false,
+    "probability": "23.4%",
+    "calculation_breakdown": {
+      "sample_size": 98,
+      "regional_readings_400km": 1,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 27.1,
+      "intensity_component": 31.5,
+      "momentum_component": 0.0
+    },
+    "time_of_event": "2026-12-02T22:42:26Z"
+  },
+  {
     "primary_threat": "Forecasted Severe Storm Surge Window",
     "location": "Bangalore, India",
     "severity": "Severe",
@@ -25145,30 +25170,5 @@
       "momentum_component": 32.0
     },
     "time_of_event": "2026-11-28T06:12:19Z"
-  },
-  {
-    "primary_threat": "Forecasted Volcanic Eruption Window",
-    "location": "Sierra Nevada, Colombia",
-    "severity": "Severe",
-    "lat": 1.2,
-    "lon": -77.5,
-    "cascading_effects": [
-      "ash fall affecting air traffic",
-      "lahar flows impacting downstream communities"
-    ],
-    "is_demo": false,
-    "probability": "23.8%",
-    "calculation_breakdown": {
-      "sample_size": 98,
-      "regional_readings_400km": 0,
-      "recent_24h_readings": 0,
-      "oef_b_value": 1.0,
-      "max_barometric_drop_hpa": 0.0,
-      "max_gnss_drift_mm": 0.0,
-      "density_component": 12.0,
-      "intensity_component": 31.5,
-      "momentum_component": 32.0
-    },
-    "time_of_event": "2026-11-28T16:08:09Z"
   }
 ]
