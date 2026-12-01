@@ -1,5 +1,30 @@
 [
   {
+    "primary_threat": "Forecasted Tsunami Wave Arrival Window",
+    "location": "Northern Sumatra, Indonesia",
+    "severity": "Severe",
+    "lat": 3.5,
+    "lon": 97.0,
+    "cascading_effects": [
+      "coastal inundation",
+      "saline intrusion into freshwater systems"
+    ],
+    "is_demo": false,
+    "probability": "23.8%",
+    "calculation_breakdown": {
+      "sample_size": 98,
+      "regional_readings_400km": 0,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 12.0,
+      "intensity_component": 31.5,
+      "momentum_component": 32.0
+    },
+    "time_of_event": "2026-12-02T16:04:37Z"
+  },
+  {
     "primary_threat": "Forecasted Major Earthquake Window",
     "location": "Sakhalin Island, Russia",
     "severity": "Severe",
@@ -25139,30 +25164,5 @@
       "momentum_component": 32.0
     },
     "time_of_event": "2026-11-27T21:40:25Z"
-  },
-  {
-    "primary_threat": "Forecasted Dust Storm Window",
-    "location": "Sahara Desert, Algeria",
-    "severity": "Severe",
-    "lat": 27.0,
-    "lon": 2.5,
-    "cascading_effects": [
-      "Reduced visibility affecting aviation",
-      "Air quality degradation causing respiratory issues"
-    ],
-    "is_demo": false,
-    "probability": "23.8%",
-    "calculation_breakdown": {
-      "sample_size": 90,
-      "regional_readings_400km": 0,
-      "recent_24h_readings": 0,
-      "oef_b_value": 1.0,
-      "max_barometric_drop_hpa": 0.0,
-      "max_gnss_drift_mm": 0.0,
-      "density_component": 12.0,
-      "intensity_component": 31.5,
-      "momentum_component": 32.0
-    },
-    "time_of_event": "2026-11-27T23:35:11Z"
   }
 ]
