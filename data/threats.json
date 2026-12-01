@@ -1,5 +1,30 @@
 [
   {
+    "primary_threat": "Forecasted Volcanic Eruption Window",
+    "location": "San Mateo County, California, USA",
+    "severity": "Severe",
+    "lat": 38.8355,
+    "lon": -122.7852,
+    "cascading_effects": [
+      "ashfall impacting air quality",
+      "lahar flows affecting downstream communities"
+    ],
+    "is_demo": false,
+    "probability": "90.4%",
+    "calculation_breakdown": {
+      "sample_size": 1000,
+      "regional_readings_400km": 96,
+      "recent_24h_readings": 73,
+      "oef_b_value": 0.45,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 99.0,
+      "intensity_component": 77.1,
+      "momentum_component": 100.0
+    },
+    "time_of_event": "2026-12-02T01:36:20Z"
+  },
+  {
     "primary_threat": "Forecasted Severe Storm Window",
     "location": "Iwate Prefecture, Japan",
     "severity": "Severe",
