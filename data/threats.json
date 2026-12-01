@@ -1,5 +1,31 @@
 [
   {
+    "primary_threat": "Forecasted Earthquake Window",
+    "location": "Kurdistan Region, Iraq",
+    "severity": "Severe",
+    "lat": 33.472,
+    "lon": 46.867,
+    "cascading_effects": [
+      "aftershocks",
+      "landslides",
+      "building collapse"
+    ],
+    "is_demo": false,
+    "probability": "57.2%",
+    "calculation_breakdown": {
+      "sample_size": 1000,
+      "regional_readings_400km": 2,
+      "recent_24h_readings": 2,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 25.7,
+      "intensity_component": 67.4,
+      "momentum_component": 100.0
+    },
+    "time_of_event": "2026-12-02T07:41:16Z"
+  },
+  {
     "primary_threat": "Forecasted Severe Storm Window",
     "location": "San Bernardino County, California, USA",
     "severity": "Severe",
