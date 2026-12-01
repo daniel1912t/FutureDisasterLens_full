@@ -14,6 +14,7 @@ import requests
 RABBITMQ_HOST = os.environ.get('RABBITMQ_HOST', 'localhost')
 QUEUE_NAME = 'disaster_telemetry'
 MAX_RECORDS = 1000
+MIN_PROBABILITY_PCT = 50.0
 
 # DUAL API KEY ROTATION SETUP
 GROQ_KEYS = [k.strip() for k in [os.environ.get('GROQ_API_KEY'), os.environ.get('GROQ_API_KEY_2')] if k and k.strip()]
@@ -70,6 +71,7 @@ def update_health_status(status, message, details=None):
         "status": status,
         "model": MODEL_ID,
         "dataset_capacity": MAX_RECORDS,
+        "min_probability_threshold_pct": MIN_PROBABILITY_PCT,
         "active_key_slot": (key_index % len(GROQ_KEYS)) + 1 if GROQ_KEYS else 0,
         "total_keys_loaded": len(GROQ_KEYS),
         "github_configured": bool(GITHUB_TOKEN),
@@ -83,8 +85,27 @@ def update_health_status(status, message, details=None):
     except Exception:
         pass
 
-print(f"=== [BOOT] RAW PHYSICS TELEMETRY ENGINE: {MODEL_ID} ===", flush=True)
+print(f"=== [BOOT] RAW PHYSICS TELEMETRY ENGINE: {MODEL_ID} (MIN PROB: {MIN_PROBABILITY_PCT}%) ===", flush=True)
 update_health_status("ONLINE", "Ingesting raw OEF micro-seismicity, GNSS mm drift, and hPa pressure")
+
+# ----------------- PROBABILITY FILTERING (<50% DELETED) -----------------
+def parse_probability_pct(prob_str):
+    if prob_str is None:
+        return 0.0
+    m = re.search(r'(\d+(?:\.\d+)?)', str(prob_str))
+    return float(m.group(1)) if m else 0.0
+
+def filter_min_probability(items, min_pct=MIN_PROBABILITY_PCT):
+    kept = []
+    dropped = 0
+    for it in items:
+        if parse_probability_pct(it.get("probability")) >= min_pct:
+            kept.append(it)
+        else:
+            dropped += 1
+    if dropped > 0:
+        print(f"🗑️ [FILTER <{min_pct}%]: Deleted {dropped} forecast(s) below {min_pct}% probability.", flush=True)
+    return kept
 
 # ----------------- GEOSPATIAL & OEF / PHYSICS PROBABILITY ENGINE -----------------
 def haversine_km(lat1, lon1, lat2, lon2):
@@ -195,8 +216,9 @@ def calculate_hazard_probability(target_lat, target_lon, severity, telemetry_poo
     return f"{calibrated_prob}%", breakdown
 
 def deduplicate_active_threats(items):
+    qualified = filter_min_probability(items, MIN_PROBABILITY_PCT)
     unique = []
-    for item in items:
+    for item in qualified:
         lat1 = float(item.get("lat", 0))
         lon1 = float(item.get("lon", 0))
         title1 = item.get("primary_threat", "").lower()
@@ -251,11 +273,11 @@ def commit_threats_to_github(items):
     if not GITHUB_TOKEN:
         return
 
+    capped_items = deduplicate_active_threats(items)[:MAX_RECORDS]
     sha, _, status = get_github_file_info()
-    if not items and status != 404:
+    if not capped_items and status != 404:
         return
 
-    capped_items = items[:MAX_RECORDS]
     json_text = json.dumps(capped_items, indent=2)
     b64_content = base64.b64encode(json_text.encode("utf-8")).decode("utf-8")
 
@@ -267,7 +289,7 @@ def commit_threats_to_github(items):
 
     action = "update" if sha else "create"
     payload = {
-        "message": f"telemetry: {action} {GITHUB_FILE_PATH} ({len(capped_items)}/{MAX_RECORDS} records) [skip ci]",
+        "message": f"telemetry: {action} {GITHUB_FILE_PATH} ({len(capped_items)}/{MAX_RECORDS} >=50% records) [skip ci]",
         "content": b64_content,
         "branch": GITHUB_BRANCH
     }
@@ -277,26 +299,36 @@ def commit_threats_to_github(items):
     try:
         res = requests.put(url, headers=headers, json=payload, timeout=20)
         if res.status_code in [200, 201]:
-            print(f"🚀 [GITHUB SYNC]: Saved {len(capped_items)} records to {GITHUB_REPO}/{GITHUB_FILE_PATH}", flush=True)
+            print(f"🚀 [GITHUB SYNC]: Saved {len(capped_items)} records (>=50%) to {GITHUB_REPO}/{GITHUB_FILE_PATH}", flush=True)
     except Exception as e:
         print(f"[-] GitHub write exception: {e}", flush=True)
 
-# Restore up to 1,000 records from GitHub on startup
+# Restore up to 1,000 >=50% records from GitHub on startup and purge any <50% entries
 _, initial_gh_items, init_status = get_github_file_info()
 boot_items = deduplicate_active_threats(initial_gh_items)[:MAX_RECORDS]
 
 if boot_items:
-    print(f"📥 [GITHUB RESTORE]: Loaded {len(boot_items)} records from GitHub.", flush=True)
+    print(f"📥 [GITHUB RESTORE]: Loaded {len(boot_items)} qualified (>=50%) records from GitHub.", flush=True)
     with open(ALL_DATA_FILE, 'w', encoding='utf-8') as f:
         json.dump(boot_items, f, indent=2)
     with open(DATA_FILE, 'w', encoding='utf-8') as f:
         json.dump(boot_items[0], f, indent=2)
     with open(STATE_FILE, 'w', encoding='utf-8') as f:
         json.dump({"total_records": len(boot_items), "items": boot_items}, f, indent=2)
+    if len(boot_items) != len(initial_gh_items):
+        commit_threats_to_github(boot_items)
 elif init_status == 404:
     commit_threats_to_github([])
 
 def save_prediction_to_disk(new_ai_result):
+    if parse_probability_pct(new_ai_result.get("probability")) < MIN_PROBABILITY_PCT:
+        print(
+            f"🗑️ [DELETED <{MIN_PROBABILITY_PCT}%]: '{new_ai_result.get('primary_threat')}' "
+            f"({new_ai_result.get('probability')}) discarded.",
+            flush=True
+        )
+        return
+
     _, remote_items, _ = get_github_file_info()
     local_items = []
     if os.path.exists(ALL_DATA_FILE):
@@ -505,7 +537,6 @@ def run_ai_prediction_cycle(telemetry_pool):
         for t in existing_threats[:12]
     ) or "None yet."
 
-    # Build a balanced sample of pure physical measurements (Barometric hPa, GNSS mm, Orbital Radiance, OEF)
     baro = [s for s in telemetry_pool if s.get("category") == "BAROMETRIC_HPA"]
     gnss = [s for s in telemetry_pool if s.get("category") == "GNSS_CRUSTAL_MM"]
     sat = [s for s in telemetry_pool if s.get("category") == "ORBITAL_RADIANCE"]
@@ -602,6 +633,19 @@ def run_ai_prediction_cycle(telemetry_pool):
                 )
                 ai_result["probability"] = calc_prob
                 ai_result["calculation_breakdown"] = breakdown
+
+                if parse_probability_pct(calc_prob) < MIN_PROBABILITY_PCT:
+                    print(
+                        f"🗑️ [DELETED <{MIN_PROBABILITY_PCT}%]: '{ai_result.get('primary_threat')}' "
+                        f"({calc_prob}) below {MIN_PROBABILITY_PCT}% cutoff.",
+                        flush=True
+                    )
+                    update_health_status(
+                        "ONLINE",
+                        f"Deleted forecast ({calc_prob}) below {MIN_PROBABILITY_PCT}% threshold"
+                    )
+                    rotate_groq_key()
+                    return
 
                 eta_hours = None
                 if "eta_hours_from_now" in ai_result:
