@@ -1,6 +1,31 @@
 [
   {
     "primary_threat": "Forecasted Volcanic Eruption Window",
+    "location": "Katla Volcano, Iceland",
+    "severity": "Severe",
+    "lat": 63.633,
+    "lon": -19.05,
+    "cascading_effects": [
+      "ash plume disrupting air traffic",
+      "glacial outburst floods (j\u00f6kulhlaup)"
+    ],
+    "is_demo": false,
+    "probability": "23.4%",
+    "calculation_breakdown": {
+      "sample_size": 98,
+      "regional_readings_400km": 1,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 27.1,
+      "intensity_component": 31.5,
+      "momentum_component": 0.0
+    },
+    "time_of_event": "2026-12-02T07:19:07Z"
+  },
+  {
+    "primary_threat": "Forecasted Volcanic Eruption Window",
     "location": "Mount Fuji, Japan",
     "severity": "Severe",
     "lat": 35.3606,
@@ -2564,31 +2589,6 @@
       "momentum_component": 0.0
     },
     "time_of_event": "2026-12-01T19:18:01Z"
-  },
-  {
-    "primary_threat": "Forecasted Volcanic Eruption Window",
-    "location": "Icelandic Rift Zone, Iceland",
-    "severity": "Severe",
-    "lat": 64.5,
-    "lon": -18.0,
-    "cascading_effects": [
-      "ash plume affecting air traffic",
-      "glacial outburst floods"
-    ],
-    "is_demo": false,
-    "probability": "23.4%",
-    "calculation_breakdown": {
-      "sample_size": 98,
-      "regional_readings_400km": 1,
-      "recent_24h_readings": 0,
-      "oef_b_value": 1.0,
-      "max_barometric_drop_hpa": 0.0,
-      "max_gnss_drift_mm": 0.0,
-      "density_component": 27.1,
-      "intensity_component": 31.5,
-      "momentum_component": 0.0
-    },
-    "time_of_event": "2026-12-02T07:10:40Z"
   },
   {
     "primary_threat": "Forecasted Severe Flood Window",
