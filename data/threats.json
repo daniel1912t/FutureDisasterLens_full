@@ -1,6 +1,31 @@
 [
   {
     "primary_threat": "Forecasted Volcanic Eruption Window",
+    "location": "Rift Valley Province, Kenya",
+    "severity": "Severe",
+    "lat": -0.5,
+    "lon": 36.0,
+    "cascading_effects": [
+      "ashfall affecting air traffic",
+      "lahar flows threatening downstream settlements"
+    ],
+    "is_demo": false,
+    "probability": "23.8%",
+    "calculation_breakdown": {
+      "sample_size": 98,
+      "regional_readings_400km": 0,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 12.0,
+      "intensity_component": 31.5,
+      "momentum_component": 32.0
+    },
+    "time_of_event": "2026-12-02T14:57:31Z"
+  },
+  {
+    "primary_threat": "Forecasted Volcanic Eruption Window",
     "location": "Santiago del Estero Province, Argentina",
     "severity": "Severe",
     "lat": -27.8,
@@ -25141,30 +25166,5 @@
       "momentum_component": 32.0
     },
     "time_of_event": "2026-11-27T22:33:25Z"
-  },
-  {
-    "primary_threat": "Forecasted Flash Flood Window",
-    "location": "Central Java, Indonesia",
-    "severity": "Severe",
-    "lat": -7.5,
-    "lon": 110.0,
-    "cascading_effects": [
-      "riverbank overtopping",
-      "landslide risk increase"
-    ],
-    "is_demo": false,
-    "probability": "23.8%",
-    "calculation_breakdown": {
-      "sample_size": 90,
-      "regional_readings_400km": 0,
-      "recent_24h_readings": 0,
-      "oef_b_value": 1.0,
-      "max_barometric_drop_hpa": 0.0,
-      "max_gnss_drift_mm": 0.0,
-      "density_component": 12.0,
-      "intensity_component": 31.5,
-      "momentum_component": 32.0
-    },
-    "time_of_event": "2026-11-27T22:29:11Z"
   }
 ]
