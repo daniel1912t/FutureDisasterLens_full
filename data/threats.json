@@ -1,6 +1,31 @@
 [
   {
     "primary_threat": "Forecasted Volcanic Eruption Window",
+    "location": "Iceland, Reykjanes Peninsula",
+    "severity": "Severe",
+    "lat": 63.9,
+    "lon": -22.4,
+    "cascading_effects": [
+      "ash plume dispersal affecting air traffic",
+      "glacial meltwater floods"
+    ],
+    "is_demo": false,
+    "probability": "23.4%",
+    "calculation_breakdown": {
+      "sample_size": 98,
+      "regional_readings_400km": 1,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 27.1,
+      "intensity_component": 31.5,
+      "momentum_component": 0.0
+    },
+    "time_of_event": "2026-12-02T11:50:34Z"
+  },
+  {
+    "primary_threat": "Forecasted Volcanic Eruption Window",
     "location": "Yellowstone National Park, USA",
     "severity": "Severe",
     "lat": 44.428,
@@ -2514,31 +2539,6 @@
       "momentum_component": 0.0
     },
     "time_of_event": "2026-12-02T12:06:59Z"
-  },
-  {
-    "primary_threat": "Forecasted Volcanic Eruption Window",
-    "location": "Reykjanes Peninsula, Iceland",
-    "severity": "Severe",
-    "lat": 63.8,
-    "lon": -22.5,
-    "cascading_effects": [
-      "ash plume dispersal affecting air traffic",
-      "lava flows threatening nearby settlements"
-    ],
-    "is_demo": false,
-    "probability": "23.8%",
-    "calculation_breakdown": {
-      "sample_size": 90,
-      "regional_readings_400km": 0,
-      "recent_24h_readings": 0,
-      "oef_b_value": 1.0,
-      "max_barometric_drop_hpa": 0.0,
-      "max_gnss_drift_mm": 0.0,
-      "density_component": 12.0,
-      "intensity_component": 31.5,
-      "momentum_component": 32.0
-    },
-    "time_of_event": "2026-12-02T11:59:51Z"
   },
   {
     "primary_threat": "Forecasted Volcanic Eruption Window",
