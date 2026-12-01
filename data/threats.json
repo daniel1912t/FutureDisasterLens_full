@@ -1,5 +1,30 @@
 [
   {
+    "primary_threat": "Forecasted Volcanic Eruption Window",
+    "location": "Mount Fuji, Japan",
+    "severity": "Severe",
+    "lat": 35.3606,
+    "lon": 138.7274,
+    "cascading_effects": [
+      "ashfall affecting air traffic",
+      "lava flows threatening nearby settlements"
+    ],
+    "is_demo": false,
+    "probability": "23.4%",
+    "calculation_breakdown": {
+      "sample_size": 98,
+      "regional_readings_400km": 1,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 27.1,
+      "intensity_component": 31.5,
+      "momentum_component": 0.0
+    },
+    "time_of_event": "2026-12-02T13:12:19Z"
+  },
+  {
     "primary_threat": "Forecasted Major Earthquake Window",
     "location": "North Anatolian Fault, Turkey",
     "severity": "Severe",
@@ -1002,31 +1027,6 @@
       "momentum_component": 0.0
     },
     "time_of_event": "2026-12-02T13:22:24Z"
-  },
-  {
-    "primary_threat": "Forecasted Earthquake Window",
-    "location": "Kanto Region, Japan",
-    "severity": "Severe",
-    "lat": 35.7,
-    "lon": 139.8,
-    "cascading_effects": [
-      "building collapse",
-      "infrastructure disruption"
-    ],
-    "is_demo": false,
-    "probability": "23.4%",
-    "calculation_breakdown": {
-      "sample_size": 98,
-      "regional_readings_400km": 1,
-      "recent_24h_readings": 0,
-      "oef_b_value": 1.0,
-      "max_barometric_drop_hpa": 0.0,
-      "max_gnss_drift_mm": 0.0,
-      "density_component": 27.1,
-      "intensity_component": 31.5,
-      "momentum_component": 0.0
-    },
-    "time_of_event": "2026-12-02T13:14:33Z"
   },
   {
     "primary_threat": "Forecasted Volcanic Eruption Window",
