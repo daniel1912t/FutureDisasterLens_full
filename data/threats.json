@@ -1,5 +1,30 @@
 [
   {
+    "primary_threat": "Forecasted Severe Landslide Window",
+    "location": "Northern Andes, Ecuador",
+    "severity": "Severe",
+    "lat": 0.5,
+    "lon": -78.0,
+    "cascading_effects": [
+      "river damming",
+      "downstream flooding"
+    ],
+    "is_demo": false,
+    "probability": "23.8%",
+    "calculation_breakdown": {
+      "sample_size": 98,
+      "regional_readings_400km": 0,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 12.0,
+      "intensity_component": 31.5,
+      "momentum_component": 32.0
+    },
+    "time_of_event": "2026-12-02T00:12:44Z"
+  },
+  {
     "primary_threat": "Forecasted Severe Hurricane Window",
     "location": "Haiti, Caribbean",
     "severity": "Severe",
@@ -25142,30 +25167,5 @@
       "momentum_component": 32.0
     },
     "time_of_event": "2026-11-27T19:37:52Z"
-  },
-  {
-    "primary_threat": "Forecasted Volcanic Eruption Window",
-    "location": "Sicily, Italy",
-    "severity": "Extreme",
-    "lat": 37.75,
-    "lon": 15.0,
-    "cascading_effects": [
-      "ashfall affecting air traffic",
-      "lahar flows impacting downstream communities"
-    ],
-    "is_demo": false,
-    "probability": "26.7%",
-    "calculation_breakdown": {
-      "sample_size": 90,
-      "regional_readings_400km": 0,
-      "recent_24h_readings": 0,
-      "oef_b_value": 1.0,
-      "max_barometric_drop_hpa": 0.0,
-      "max_gnss_drift_mm": 0.0,
-      "density_component": 12.0,
-      "intensity_component": 38.7,
-      "momentum_component": 32.0
-    },
-    "time_of_event": "2026-11-27T17:29:19Z"
   }
 ]
