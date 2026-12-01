@@ -1,5 +1,31 @@
 [
   {
+    "primary_threat": "Forecasted Tsunami Window",
+    "location": "Kohala Coast, Hawaii, United States",
+    "severity": "Severe",
+    "lat": 20.0,
+    "lon": -155.5,
+    "cascading_effects": [
+      "coastal inundation",
+      "infrastructure damage",
+      "saline contamination of freshwater sources"
+    ],
+    "is_demo": false,
+    "probability": "29.5%",
+    "calculation_breakdown": {
+      "sample_size": 98,
+      "regional_readings_400km": 3,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 42.2,
+      "intensity_component": 31.5,
+      "momentum_component": 0.0
+    },
+    "time_of_event": "2026-12-02T03:57:30Z"
+  },
+  {
     "primary_threat": "Forecasted Volcanic Eruption Window",
     "location": "Sicily, Italy",
     "severity": "Severe",
@@ -25139,30 +25165,5 @@
       "momentum_component": 32.0
     },
     "time_of_event": "2026-11-27T21:32:29Z"
-  },
-  {
-    "primary_threat": "Forecasted Severe Tropical Cyclone Window",
-    "location": "Azores, Portugal",
-    "severity": "Severe",
-    "lat": 38.7,
-    "lon": -27.2,
-    "cascading_effects": [
-      "high winds causing structural damage",
-      "storm surge leading to coastal flooding"
-    ],
-    "is_demo": false,
-    "probability": "23.8%",
-    "calculation_breakdown": {
-      "sample_size": 90,
-      "regional_readings_400km": 0,
-      "recent_24h_readings": 0,
-      "oef_b_value": 1.0,
-      "max_barometric_drop_hpa": 0.0,
-      "max_gnss_drift_mm": 0.0,
-      "density_component": 12.0,
-      "intensity_component": 31.5,
-      "momentum_component": 32.0
-    },
-    "time_of_event": "2026-11-28T07:29:15Z"
   }
 ]
