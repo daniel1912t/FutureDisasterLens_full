@@ -1,5 +1,30 @@
 [
   {
+    "primary_threat": "Forecasted Severe Hurricane Window",
+    "location": "Haiti, Caribbean",
+    "severity": "Severe",
+    "lat": 18.9,
+    "lon": -72.3,
+    "cascading_effects": [
+      "extreme rainfall leading to flash floods",
+      "storm surge causing coastal inundation"
+    ],
+    "is_demo": false,
+    "probability": "23.4%",
+    "calculation_breakdown": {
+      "sample_size": 98,
+      "regional_readings_400km": 1,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 27.1,
+      "intensity_component": 31.5,
+      "momentum_component": 0.0
+    },
+    "time_of_event": "2026-12-02T12:06:59Z"
+  },
+  {
     "primary_threat": "Forecasted Volcanic Eruption Window",
     "location": "Reykjanes Peninsula, Iceland",
     "severity": "Severe",
@@ -25142,31 +25167,5 @@
       "momentum_component": 32.0
     },
     "time_of_event": "2026-11-27T17:29:19Z"
-  },
-  {
-    "primary_threat": "Forecasted Severe Flash Flood Window",
-    "location": "Jakarta, Indonesia",
-    "severity": "Severe",
-    "lat": -6.2,
-    "lon": 106.8,
-    "cascading_effects": [
-      "urban inundation",
-      "transport disruption",
-      "soil liquefaction risk"
-    ],
-    "is_demo": false,
-    "probability": "23.8%",
-    "calculation_breakdown": {
-      "sample_size": 90,
-      "regional_readings_400km": 0,
-      "recent_24h_readings": 0,
-      "oef_b_value": 1.0,
-      "max_barometric_drop_hpa": 0.0,
-      "max_gnss_drift_mm": 0.0,
-      "density_component": 12.0,
-      "intensity_component": 31.5,
-      "momentum_component": 32.0
-    },
-    "time_of_event": "2026-11-27T17:25:00Z"
   }
 ]
