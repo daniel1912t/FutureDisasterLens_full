@@ -1,5 +1,31 @@
 [
   {
+    "primary_threat": "Forecasted Severe Storm Window",
+    "location": "Taiwan, East Asia",
+    "severity": "Severe",
+    "lat": 23.9,
+    "lon": 121.6,
+    "cascading_effects": [
+      "flash flooding",
+      "landslides",
+      "power outages"
+    ],
+    "is_demo": false,
+    "probability": "60.9%",
+    "calculation_breakdown": {
+      "sample_size": 1000,
+      "regional_readings_400km": 4,
+      "recent_24h_readings": 2,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.9,
+      "max_gnss_drift_mm": 0.31,
+      "density_component": 36.8,
+      "intensity_component": 70.4,
+      "momentum_component": 90.0
+    },
+    "time_of_event": "2026-12-02T16:12:52Z"
+  },
+  {
     "primary_threat": "Forecasted Earthquake Window",
     "location": "Los R\u00edos Region, Chile",
     "severity": "Severe",
