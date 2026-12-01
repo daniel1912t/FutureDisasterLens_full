@@ -1,6 +1,31 @@
 [
   {
     "primary_threat": "Forecasted Severe Storm Window",
+    "location": "Gulf of Oman, Oman",
+    "severity": "Severe",
+    "lat": 22.5,
+    "lon": 58.5,
+    "cascading_effects": [
+      "coastal flooding",
+      "high wind damage to infrastructure"
+    ],
+    "is_demo": false,
+    "probability": "23.8%",
+    "calculation_breakdown": {
+      "sample_size": 98,
+      "regional_readings_400km": 0,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 12.0,
+      "intensity_component": 31.5,
+      "momentum_component": 32.0
+    },
+    "time_of_event": "2026-12-02T04:08:59Z"
+  },
+  {
+    "primary_threat": "Forecasted Severe Storm Window",
     "location": "Eastern Visayas, Philippines",
     "severity": "Severe",
     "lat": 11.0,
@@ -25140,30 +25165,5 @@
       "momentum_component": 32.0
     },
     "time_of_event": "2026-11-28T03:46:14Z"
-  },
-  {
-    "primary_threat": "Forecasted Volcanic Eruption Window",
-    "location": "Sicily, Italy",
-    "severity": "Severe",
-    "lat": 37.75,
-    "lon": 15.0,
-    "cascading_effects": [
-      "ashfall disrupting air traffic",
-      "lahar flows affecting downstream communities"
-    ],
-    "is_demo": false,
-    "probability": "23.8%",
-    "calculation_breakdown": {
-      "sample_size": 90,
-      "regional_readings_400km": 0,
-      "recent_24h_readings": 0,
-      "oef_b_value": 1.0,
-      "max_barometric_drop_hpa": 0.0,
-      "max_gnss_drift_mm": 0.0,
-      "density_component": 12.0,
-      "intensity_component": 31.5,
-      "momentum_component": 32.0
-    },
-    "time_of_event": "2026-11-27T15:39:53Z"
   }
 ]
