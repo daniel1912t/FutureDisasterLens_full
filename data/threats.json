@@ -1,5 +1,31 @@
 [
   {
+    "primary_threat": "Forecasted Earthquake Window",
+    "location": "Iwate Prefecture, Japan",
+    "severity": "Severe",
+    "lat": 39.0,
+    "lon": 141.1,
+    "cascading_effects": [
+      "tsunami generation",
+      "landslide risk",
+      "infrastructure damage"
+    ],
+    "is_demo": false,
+    "probability": "58.2%",
+    "calculation_breakdown": {
+      "sample_size": 1000,
+      "regional_readings_400km": 4,
+      "recent_24h_readings": 2,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 1.9,
+      "max_gnss_drift_mm": 0.28,
+      "density_component": 36.8,
+      "intensity_component": 63.8,
+      "momentum_component": 90.0
+    },
+    "time_of_event": "2026-12-02T01:34:46Z"
+  },
+  {
     "primary_threat": "Forecasted Severe Storm Window",
     "location": "Alaska, USA",
     "severity": "Severe",
