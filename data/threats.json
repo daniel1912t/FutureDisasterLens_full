@@ -1,5 +1,30 @@
 [
   {
+    "primary_threat": "Forecasted Tsunami Window",
+    "location": "Santiago, Chile",
+    "severity": "Severe",
+    "lat": -33.4489,
+    "lon": -70.6693,
+    "cascading_effects": [
+      "coastal inundation",
+      "infrastructure damage"
+    ],
+    "is_demo": false,
+    "probability": "23.4%",
+    "calculation_breakdown": {
+      "sample_size": 98,
+      "regional_readings_400km": 1,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 27.1,
+      "intensity_component": 31.5,
+      "momentum_component": 0.0
+    },
+    "time_of_event": "2026-12-02T22:18:04Z"
+  },
+  {
     "primary_threat": "Forecasted Flash Flood Window",
     "location": "Lusaka, Zambia",
     "severity": "Severe",
@@ -25143,30 +25168,5 @@
       "momentum_component": 32.0
     },
     "time_of_event": "2026-11-28T15:51:00Z"
-  },
-  {
-    "primary_threat": "Forecasted Severe Windstorm Window",
-    "location": "Central California, United States",
-    "severity": "Severe",
-    "lat": 36.5,
-    "lon": -119.7,
-    "cascading_effects": [
-      "tree uprooting",
-      "power grid failures"
-    ],
-    "is_demo": false,
-    "probability": "41.0%",
-    "calculation_breakdown": {
-      "sample_size": 98,
-      "regional_readings_400km": 14,
-      "recent_24h_readings": 0,
-      "oef_b_value": 1.0,
-      "max_barometric_drop_hpa": 0.0,
-      "max_gnss_drift_mm": 0.0,
-      "density_component": 70.9,
-      "intensity_component": 31.5,
-      "momentum_component": 0.0
-    },
-    "time_of_event": "2026-11-28T05:42:30Z"
   }
 ]
