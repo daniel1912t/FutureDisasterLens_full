@@ -1,5 +1,30 @@
 [
   {
+    "primary_threat": "Forecasted Severe Storm Window",
+    "location": "Mombasa, Kenya",
+    "severity": "Severe",
+    "lat": -4.0435,
+    "lon": 39.6682,
+    "cascading_effects": [
+      "Coastal flooding",
+      "Landslides in adjacent highlands"
+    ],
+    "is_demo": false,
+    "probability": "23.8%",
+    "calculation_breakdown": {
+      "sample_size": 98,
+      "regional_readings_400km": 0,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 12.0,
+      "intensity_component": 31.5,
+      "momentum_component": 32.0
+    },
+    "time_of_event": "2026-12-02T04:24:30Z"
+  },
+  {
     "primary_threat": "Forecasted Major Earthquake Window",
     "location": "Kanto Region, Japan",
     "severity": "Severe",
@@ -25138,31 +25163,5 @@
       "momentum_component": 32.0
     },
     "time_of_event": "2026-11-28T07:39:46Z"
-  },
-  {
-    "primary_threat": "Forecasted Severe Flood Window",
-    "location": "Andean Highlands, Peru",
-    "severity": "Severe",
-    "lat": -13.2,
-    "lon": -72.5,
-    "cascading_effects": [
-      "river overflow",
-      "landslide risk",
-      "infrastructure damage"
-    ],
-    "is_demo": false,
-    "probability": "23.8%",
-    "calculation_breakdown": {
-      "sample_size": 90,
-      "regional_readings_400km": 0,
-      "recent_24h_readings": 0,
-      "oef_b_value": 1.0,
-      "max_barometric_drop_hpa": 0.0,
-      "max_gnss_drift_mm": 0.0,
-      "density_component": 12.0,
-      "intensity_component": 31.5,
-      "momentum_component": 32.0
-    },
-    "time_of_event": "2026-11-28T11:31:25Z"
   }
 ]
