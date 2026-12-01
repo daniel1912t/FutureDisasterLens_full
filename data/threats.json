@@ -1,5 +1,30 @@
 [
   {
+    "primary_threat": "Forecasted Earthquake Window",
+    "location": "Kamchatka Peninsula, Russia",
+    "severity": "Moderate",
+    "lat": 51.792,
+    "lon": 177.143,
+    "cascading_effects": [
+      "ground shaking causing structural damage",
+      "potential landslides in mountainous terrain"
+    ],
+    "is_demo": false,
+    "probability": "78.6%",
+    "calculation_breakdown": {
+      "sample_size": 1000,
+      "regional_readings_400km": 172,
+      "recent_24h_readings": 38,
+      "oef_b_value": 0.45,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 99.0,
+      "intensity_component": 77.7,
+      "momentum_component": 39.8
+    },
+    "time_of_event": "2026-12-02T10:16:39Z"
+  },
+  {
     "primary_threat": "Forecasted Severe Storm Window",
     "location": "Taiwan, East Asia",
     "severity": "Severe",
