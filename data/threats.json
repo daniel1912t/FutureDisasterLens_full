@@ -1,5 +1,31 @@
 [
   {
+    "primary_threat": "Forecasted Major Earthquake Window",
+    "location": "Central California, United States",
+    "severity": "Severe",
+    "lat": 36.5,
+    "lon": -119.7,
+    "cascading_effects": [
+      "aftershock sequence",
+      "triggered landslides",
+      "infrastructure damage"
+    ],
+    "is_demo": false,
+    "probability": "45.4%",
+    "calculation_breakdown": {
+      "sample_size": 98,
+      "regional_readings_400km": 24,
+      "recent_24h_readings": 0,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.0,
+      "density_component": 82.1,
+      "intensity_component": 31.5,
+      "momentum_component": 0.0
+    },
+    "time_of_event": "2026-12-02T01:52:22Z"
+  },
+  {
     "primary_threat": "Forecasted Severe Storm Window",
     "location": "Cape Verde Coast, Cape Verde",
     "severity": "Severe",
@@ -25138,30 +25164,5 @@
       "momentum_component": 32.0
     },
     "time_of_event": "2026-11-28T11:08:56Z"
-  },
-  {
-    "primary_threat": "Forecasted Severe Dust Storm Window",
-    "location": "Sahara Desert, Algeria",
-    "severity": "Severe",
-    "lat": 27.5,
-    "lon": 2.5,
-    "cascading_effects": [
-      "Reduced visibility affecting air traffic",
-      "Air quality degradation leading to health advisories"
-    ],
-    "is_demo": false,
-    "probability": "23.8%",
-    "calculation_breakdown": {
-      "sample_size": 90,
-      "regional_readings_400km": 0,
-      "recent_24h_readings": 0,
-      "oef_b_value": 1.0,
-      "max_barometric_drop_hpa": 0.0,
-      "max_gnss_drift_mm": 0.0,
-      "density_component": 12.0,
-      "intensity_component": 31.5,
-      "momentum_component": 32.0
-    },
-    "time_of_event": "2026-11-28T01:01:04Z"
   }
 ]
