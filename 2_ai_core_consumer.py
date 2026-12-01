@@ -15,6 +15,8 @@ RABBITMQ_HOST = os.environ.get('RABBITMQ_HOST', 'localhost')
 QUEUE_NAME = 'disaster_telemetry'
 MAX_RECORDS = 1000
 MIN_PROBABILITY_PCT = 50.0
+MIN_ETA_HOURS = 12.0
+MAX_ETA_HOURS = 30.0
 
 # DUAL API KEY ROTATION SETUP
 GROQ_KEYS = [k.strip() for k in [os.environ.get('GROQ_API_KEY'), os.environ.get('GROQ_API_KEY_2')] if k and k.strip()]
@@ -72,6 +74,7 @@ def update_health_status(status, message, details=None):
         "model": MODEL_ID,
         "dataset_capacity": MAX_RECORDS,
         "min_probability_threshold_pct": MIN_PROBABILITY_PCT,
+        "eta_window_hours": [MIN_ETA_HOURS, MAX_ETA_HOURS],
         "active_key_slot": (key_index % len(GROQ_KEYS)) + 1 if GROQ_KEYS else 0,
         "total_keys_loaded": len(GROQ_KEYS),
         "github_configured": bool(GITHUB_TOKEN),
@@ -85,7 +88,7 @@ def update_health_status(status, message, details=None):
     except Exception:
         pass
 
-print(f"=== [BOOT] RAW PHYSICS TELEMETRY ENGINE: {MODEL_ID} (MIN PROB: {MIN_PROBABILITY_PCT}%) ===", flush=True)
+print(f"=== [BOOT] RAW PHYSICS TELEMETRY ENGINE: {MODEL_ID} (ETA: {MIN_ETA_HOURS}h-{MAX_ETA_HOURS}h | MIN PROB: {MIN_PROBABILITY_PCT}%) ===", flush=True)
 update_health_status("ONLINE", "Ingesting raw OEF micro-seismicity, GNSS mm drift, and hPa pressure")
 
 # ----------------- PROBABILITY FILTERING (<50% DELETED) -----------------
@@ -378,7 +381,7 @@ def fetch_live_telemetry_direct():
         try:
             om_url = (
                 f"https://api.open-meteo.com/v1/forecast?latitude={lat}&longitude={lon}"
-                "&hourly=surface_pressure,wind_speed_10m&forecast_days=1"
+                "&hourly=surface_pressure,wind_speed_10m&forecast_days=2"
             )
             r_om = requests.get(om_url, timeout=6)
             if r_om.status_code == 200:
@@ -559,14 +562,14 @@ def run_ai_prediction_cycle(telemetry_pool):
         "You are an autonomous planetary geophysics & atmospheric forecasting AI. "
         "You receive ONLY raw physical sensor telemetry: barometric air pressure drops (hPa), "
         "GNSS tectonic plate displacement (mm/24h), orbital infrared/radiative flux (MW), and OEF micro-seismicity inter-event intervals (dt/s, depth Z). "
-        "Interpret the physical coupling to forecast an upcoming hazard before escalation. "
+        "Interpret the physical coupling to forecast an upcoming hazard within a 12 to 30 hour lead-time window. "
         "Respond ONLY with a valid JSON object. No markdown fences, no commentary. "
         "Do NOT include a probability field — probability is calculated mathematically by the statistical engine.\n\n"
         "Required JSON schema:\n"
         "{\n"
         '  "primary_threat": "Forecasted [Specific Hazard] Window",\n'
         '  "location": "Region, Country",\n'
-        '  "eta_hours_from_now": 14,\n'
+        '  "eta_hours_from_now": 24,\n'
         '  "severity": "Moderate | Severe | Extreme",\n'
         '  "lat": 0.0,\n'
         '  "lon": 0.0,\n'
@@ -582,7 +585,7 @@ def run_ai_prediction_cycle(telemetry_pool):
         "INSTRUCTIONS:\n"
         "1. Select a sensor channel showing strong physical precursor signals (e.g., negative dP/3h barometric drop, elevated GNSS mm/24h strain, high orbital radiative flux, or compressed OEF dt/s micro-seismicity).\n"
         "2. Determine the geographic region name from the coordinates (LAT, LON) and pick a region not already listed above.\n"
-        "3. Set 'eta_hours_from_now' between 4 and 68 hours.\n"
+        "3. Set 'eta_hours_from_now' to a number between 12 and 30 hours (including 12, 24, 30, or any value in between).\n"
         "4. Output valid JSON only."
     )
 
@@ -654,19 +657,21 @@ def run_ai_prediction_cycle(telemetry_pool):
                     except Exception:
                         pass
 
-                if eta_hours is not None and eta_hours > 1:
-                    future_dt = now + timedelta(hours=eta_hours)
-                    ai_result["time_of_event"] = future_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+                if eta_hours is not None and MIN_ETA_HOURS <= eta_hours <= MAX_ETA_HOURS:
+                    clamped_eta = round(eta_hours, 1)
                 else:
-                    future_dt = now + timedelta(hours=random.randint(6, 54))
-                    ai_result["time_of_event"] = future_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+                    # Pick from 12h to 30h window (biasing toward 12h, 24h, 30h, or intermediate hours)
+                    clamped_eta = float(random.choice([12, 15, 18, 21, 24, 27, 30]) + random.choice([0, 0.5]))
+                    clamped_eta = min(MAX_ETA_HOURS, max(MIN_ETA_HOURS, clamped_eta))
 
+                future_dt = now + timedelta(hours=clamped_eta)
+                ai_result["time_of_event"] = future_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
                 ai_result.pop("eta_hours_from_now", None)
 
                 save_prediction_to_disk(ai_result)
                 update_health_status(
                     "ONLINE",
-                    f"Forecasted '{ai_result.get('primary_threat')}' ({calc_prob}) from {len(telemetry_pool)} raw physics channels"
+                    f"Forecasted '{ai_result.get('primary_threat')}' ({calc_prob}, +{clamped_eta}h) from {len(telemetry_pool)} raw physics channels"
                 )
                 rotate_groq_key()
                 return
