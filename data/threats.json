@@ -1,5 +1,30 @@
 [
   {
+    "primary_threat": "Forecasted Severe Storm Window",
+    "location": "Sicily, Italy",
+    "severity": "Severe",
+    "lat": 37.75,
+    "lon": 15.0,
+    "cascading_effects": [
+      "heavy rainfall leading to flash floods",
+      "strong winds causing coastal erosion"
+    ],
+    "is_demo": false,
+    "probability": "52.9%",
+    "calculation_breakdown": {
+      "sample_size": 1000,
+      "regional_readings_400km": 2,
+      "recent_24h_readings": 1,
+      "oef_b_value": 1.0,
+      "max_barometric_drop_hpa": 0.0,
+      "max_gnss_drift_mm": 0.05,
+      "density_component": 25.7,
+      "intensity_component": 61.6,
+      "momentum_component": 90.0
+    },
+    "time_of_event": "2026-12-03T06:53:38Z"
+  },
+  {
     "primary_threat": "Forecasted Earthquake Window",
     "location": "Kamchatka Peninsula, Russia",
     "severity": "Moderate",
